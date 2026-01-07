@@ -1,4 +1,4 @@
-# Rayka Code Challenge
+# User Event Sessions
 
 Implementation of `merge_user_events(events)` with sessioning, deep meta merge, and ordered type counts.
 
